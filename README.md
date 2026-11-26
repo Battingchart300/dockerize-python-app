@@ -1,15 +1,10 @@
 # dockerize-python-app
 
-Dockerize any Python app in minutes - Dockerfile, compose setup and a 3-step guide to run it anywhere.
+I dockerize Python apps a lot, so I keep the setup I always end up with in one place. This is that template — a Dockerfile, a compose file, and an example app, so the next one starts from something that already works instead of from scratch.
 
 ## What is inside
 
-- `Dockerfile` — Python 3.12 slim image, installs requirements, runs the app with gunicorn (production server, not the Flask dev server)
-- `docker-compose.yml` — one command to build and run, port 8000
-- `app.py` — example Flask app (hello page on `/`)
-- `requirements.txt` — dependencies for the example app
-- `.dockerignore` — keeps cache and git files out of the image
-- `.github/workflows/docker-build.yml` — GitHub Actions builds the image on every push and checks that it answers on port 8000, so the template is verified without a local Docker
+`Dockerfile` uses a Python 3.12 slim image, installs the requirements, and runs the app with gunicorn — the production server, not the Flask dev server. `docker-compose.yml` builds and runs everything with one command, on port 8000. `app.py` is just an example Flask app with a hello page on `/`, `requirements.txt` holds its dependencies, and `.dockerignore` keeps cache and git files out of the image. There is also a GitHub Actions workflow (`.github/workflows/docker-build.yml`) that builds the image on every push and checks that it answers on port 8000, so the template is verified without a local Docker.
 
 ## Quick start
 
@@ -38,3 +33,5 @@ Python 3.12, Flask, gunicorn, Docker, Docker Compose. Everything runs locally.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Made by PTS6845 — https://battingchart300.github.io
